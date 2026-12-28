@@ -1,0 +1,4 @@
+android {
+    namespace 'com.tfg.test'
+    compileSdk 34
+}

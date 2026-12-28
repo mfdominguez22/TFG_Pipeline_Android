@@ -1,0 +1,158 @@
+{
+  "schemaVersion": "1.0",
+  "readerVersion": "1.1",
+  "namespace": "com.tfg.test",
+  "codeAnalysis": "none",
+  "layouts": [
+    {
+      "path": "app/src/main/res/layout/activity_login.xml",
+      "includes": [],
+      "viewStubs": 0
+    }
+  ],
+  "fields": [
+    {
+      "key": {
+        "layoutPath": "app/src/main/res/layout/activity_login.xml",
+        "resourceName": "com.tfg.test:id/tv_title"
+      },
+      "position": [
+        0
+      ],
+      "elementClass": "TextView",
+      "family": "READ_ONLY",
+      "text": {
+        "origin": "STRING_RESOURCE",
+        "key": "login_title",
+        "value": "Bienvenido a la App"
+      },
+      "previewText": null,
+      "hint": null,
+      "contentDescription": null,
+      "inputType": {
+        "state": "ABSENT",
+        "value": null,
+        "source": null
+      },
+      "autofillHints": [],
+      "importantForAutofill": null,
+      "maxLength": {
+        "state": "ABSENT",
+        "value": null,
+        "source": null
+      },
+      "maxLines": {
+        "state": "ABSENT",
+        "value": null,
+        "source": null
+      },
+      "ellipsize": {
+        "state": "ABSENT",
+        "value": null,
+        "source": null
+      },
+      "allCaps": {
+        "state": "ABSENT",
+        "value": null,
+        "source": null
+      },
+      "labels": [],
+      "editable": false,
+      "container": {
+        "elementClass": "LinearLayout",
+        "resourceName": null
+      },
+      "visibility": null,
+      "overwrite": {
+        "level": "NOT_ANALYZED",
+        "reasons": []
+      }
+    },
+    {
+      "key": {
+        "layoutPath": "app/src/main/res/layout/activity_login.xml",
+        "resourceName": "com.tfg.test:id/et_username"
+      },
+      "position": [
+        1
+      ],
+      "elementClass": "EditText",
+      "family": "EDITABLE",
+      "text": {
+        "origin": "ABSENT",
+        "key": null,
+        "value": null
+      },
+      "previewText": {
+        "kind": "TEXT",
+        "value": "maria.feijoo"
+      },
+      "hint": {
+        "value": "Usuario",
+        "fromContainer": false
+      },
+      "contentDescription": null,
+      "inputType": {
+        "state": "UNRESOLVED",
+        "value": null,
+        "source": null
+      },
+      "autofillHints": [],
+      "importantForAutofill": null,
+      "maxLength": {
+        "state": "UNRESOLVED",
+        "value": null,
+        "source": null
+      },
+      "maxLines": {
+        "state": "PRESENT",
+        "value": 1,
+        "source": "STYLE"
+      },
+      "ellipsize": {
+        "state": "UNRESOLVED",
+        "value": null,
+        "source": null
+      },
+      "allCaps": {
+        "state": "UNRESOLVED",
+        "value": null,
+        "source": null
+      },
+      "labels": [
+        {
+          "kind": "ADJACENT",
+          "resourceName": "com.tfg.test:id/tv_title",
+          "text": "Bienvenido a la App"
+        }
+      ],
+      "editable": true,
+      "container": {
+        "elementClass": "LinearLayout",
+        "resourceName": null
+      },
+      "visibility": null,
+      "overwrite": {
+        "level": "PROBABLE",
+        "reasons": [
+          "PREVIEW_TEXT"
+        ]
+      }
+    }
+  ],
+  "strings": [
+    {
+      "key": "login_title",
+      "value": "Bienvenido a la App",
+      "translatable": true,
+      "placeholders": []
+    }
+  ],
+  "counts": {
+    "textElements": 2,
+    "textElementsWithoutId": 0,
+    "attributesResolvedFromStyles": 1,
+    "alternativeLayoutsNotAnalyzed": 0,
+    "malformedFiles": []
+  }
+}
